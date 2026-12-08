@@ -1,6 +1,6 @@
-Challenge Reference & Acknowledgement
+# Challenge Reference & Acknowledgement
 
-This project is part of the 100 Days of DevOps Challenge by KodeKloud.
+## This project is part of the 100 Days of DevOps Challenge by KodeKloud.
 
 I am following the official challenge to develop practical DevOps skills through daily hands-on tasks.
 
